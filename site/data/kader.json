@@ -28,24 +28,30 @@
             "rolle": "D"
           },
           {
-            "name": "panzerhorst",
-            "klasse": "Schurke",
-            "spec": "Kampf",
-            "rolle": "D"
+            "name": "Rasmodar",
+            "klasse": "Paladin",
+            "spec": "Schutz",
+            "rolle": "T"
           },
           {
-            "name": "Tobbi",
-            "klasse": "Schurke",
-            "spec": "Kampf",
+            "name": "KALLE",
+            "klasse": "Schamane",
+            "spec": "Verstärkung",
             "rolle": "D"
           }
         ],
         [
           {
-            "name": "Rasmodar",
-            "klasse": "Paladin",
-            "spec": "Schutz",
-            "rolle": "T"
+            "name": "Tobbi",
+            "klasse": "Schurke",
+            "spec": "Kampf",
+            "rolle": "D"
+          },
+          {
+            "name": "panzerhorst",
+            "klasse": "Schurke",
+            "spec": "Kampf",
+            "rolle": "D"
           },
           {
             "name": "Reidmylips",
@@ -63,12 +69,6 @@
             "name": "Micky.",
             "klasse": "Druide",
             "spec": "Wildheit",
-            "rolle": "D"
-          },
-          {
-            "name": "KALLE",
-            "klasse": "Schamane",
-            "spec": "Verstärkung",
             "rolle": "D"
           }
         ],
@@ -150,9 +150,9 @@
         "gotw": "Schimmelmann",
         "crit": "Micky. (Bär/Katze), Karuko als Ersatz",
         "trueshot": "Reidmylips",
-        "soe": "KALLE (Gruppe 2)",
-        "goa": "HolyDeMoly (Gruppe 3)",
-        "wf": "KALLE (Gruppe 2)",
+        "soe": "HolyDeMoly",
+        "goa": "HolyDeMoly",
+        "wf": "KALLE",
         "ft": "Nicht nötig, Windzorn läuft",
         "ab": "spalding",
         "fort": "thord",
@@ -162,11 +162,11 @@
         "might": "Rasmodar: Krieger, Schurken, Jäger, Druiden",
         "wisdom": "Rasmodar: Magier, Priester, Schamanen, Paladine",
         "resaura": "Rasmodar je nach Boss",
-        "restotem": "",
+        "restotem": "Fubi je nach Boss (siehe Totems)",
         "aotw": "",
-        "mspring": "Fubi (Gruppe 4)",
-        "mtide": "",
-        "auras": "Rasmodar Andacht (G2), Riole Konzentration (G4)",
+        "mspring": "HolyDeMoly (Gruppe 3), Fubi (Gruppe 4)",
+        "mtide": "Fubi",
+        "auras": "Rasmodar Andacht (G1), Riole Konzentration (G4)",
         "bpact": "",
         "ve": "Liy0n | Emre (Gruppe 4)",
         "darkinsp": "",
@@ -182,8 +182,59 @@
         "is": "",
         "cow": ""
       },
-      "hinweise": [],
-      "taktik": {}
+      "hinweise": [
+        "Vorschlag Gruppentausch: Rasmodar und KALLE in Gruppe 1 zu Imbawarrior, Tobbi und panzerhorst in Gruppe 2. So stehen beide Tanks bei einem Schamanen mit Steinhaut. Im raid-helper genauso umstellen oder hier zurückdrehen."
+      ],
+      "taktik": {},
+      "totems": {
+        "KALLE": {
+          "erde": "Totem der Steinhaut",
+          "feuer": "Totem der Verbrennung",
+          "wasser": "Totem des heilenden Flusses",
+          "luft": "Totem des Windzorns"
+        },
+        "HolyDeMoly": {
+          "erde": "Totem der Erdstärke",
+          "feuer": "Totem der Verbrennung",
+          "wasser": "Totem der Manaquelle",
+          "luft": "Totem der luftgleichen Anmut"
+        },
+        "Fubi": {
+          "erde": "Totem des Erdstoßes",
+          "feuer": "Totem des Frostwiderstands",
+          "wasser": "Totem der Manaquelle",
+          "luft": "Totem der Erdung"
+        }
+      },
+      "totemsBoss": {
+        "gharalis": {
+          "Fubi": {
+            "luft": "Totem des Naturwiderstands"
+          },
+          "notiz": "Raidweiter DoT und Rotting Spit sind Natur."
+        },
+        "council": {
+          "Fubi": {
+            "luft": "Totem des Naturwiderstands"
+          },
+          "notiz": "Fubi bleibt bei Elder Cindarian (Hurricane ist Natur)."
+        },
+        "nythus": {
+          "Fubi": {
+            "luft": "Totem des Naturwiderstands"
+          },
+          "notiz": "Emerald Lightning ist Natur, verteilt stehen bleibt Pflicht."
+        },
+        "wildking": {
+          "KALLE": {
+            "erde": "Totem des Erdstoßes"
+          },
+          "Fubi": {
+            "luft": "Totem des Naturwiderstands"
+          },
+          "notiz": "Erdstoß wirkt nur in der eigenen Gruppe: Gruppe 2 und 3 ohne Erdstoß, dort Furchtzauberschutz und Berserkerwut nutzen. Phase 3: Wer in der Gruppe des aktiven Tanks ist, stellt Erdung gegen den Kettenblitz (KALLE in Gruppe 1, Windzorn so lange aus)."
+        }
+      }
     },
     {
       "id": "lilly",
@@ -346,9 +397,9 @@
         "gotw": "Niralta / JayP",
         "crit": "makes (Bär) oder Majoda (Mondkin), einer reicht",
         "trueshot": "Freto",
-        "soe": "Köfte (Gruppe 1)",
-        "goa": "Bimb | Timo (Gruppe 2)",
-        "wf": "Köfte (Gruppe 1)",
+        "soe": "elvau",
+        "goa": "Bimb | Timo",
+        "wf": "Köfte",
         "ft": "Nicht nötig, Windzorn läuft",
         "ab": "Spiffo",
         "fort": "Alani",
@@ -358,10 +409,10 @@
         "might": "",
         "wisdom": "",
         "resaura": "geedinho je nach Boss",
-        "restotem": "",
+        "restotem": "barty je nach Boss (siehe Totems)",
         "aotw": "",
         "mspring": "elvau (Gruppe 3), barty (Gruppe 4)",
-        "mtide": "",
+        "mtide": "barty",
         "auras": "geedinho Andacht (G2)",
         "bpact": "Krookd (Gruppe 3)",
         "ve": "Baxi (Gruppe 4)",
@@ -381,7 +432,65 @@
       "hinweise": [
         "Peppimaus kommt später, bis dahin übernimmt Baxi Willenskraft."
       ],
-      "taktik": {}
+      "taktik": {},
+      "totems": {
+        "Köfte": {
+          "erde": "Totem der Steinhaut",
+          "feuer": "Totem der Verbrennung",
+          "wasser": "Totem des heilenden Flusses",
+          "luft": "Totem des Windzorns"
+        },
+        "Bimb | Timo": {
+          "erde": "Totem der Steinhaut",
+          "feuer": "Totem der Verbrennung",
+          "wasser": "Totem des heilenden Flusses",
+          "luft": "Totem der luftgleichen Anmut"
+        },
+        "elvau": {
+          "erde": "Totem der Erdstärke",
+          "feuer": "Totem der Verbrennung",
+          "wasser": "Totem der Manaquelle",
+          "luft": "Totem der Erdung"
+        },
+        "barty": {
+          "erde": "Totem des Erdstoßes",
+          "feuer": "Totem des Frostwiderstands",
+          "wasser": "Totem der Manaquelle",
+          "luft": "Totem der Windmauer"
+        }
+      },
+      "totemsBoss": {
+        "gharalis": {
+          "barty": {
+            "luft": "Totem des Naturwiderstands"
+          },
+          "notiz": "Raidweiter DoT und Rotting Spit sind Natur."
+        },
+        "council": {
+          "barty": {
+            "luft": "Totem des Naturwiderstands"
+          },
+          "notiz": "barty bleibt bei Elder Cindarian (Hurricane ist Natur)."
+        },
+        "nythus": {
+          "barty": {
+            "luft": "Totem des Naturwiderstands"
+          },
+          "notiz": "Emerald Lightning ist Natur, verteilt stehen bleibt Pflicht."
+        },
+        "wildking": {
+          "Köfte": {
+            "erde": "Totem des Erdstoßes"
+          },
+          "Bimb | Timo": {
+            "erde": "Totem des Erdstoßes"
+          },
+          "barty": {
+            "luft": "Totem des Naturwiderstands"
+          },
+          "notiz": "Erdstoß wirkt nur in der eigenen Gruppe: Gruppe 3 (elvau hält Erdstärke) nutzt Furchtzauberschutz. Phase 3: Schamane in der Gruppe des aktiven Tanks stellt Erdung gegen den Kettenblitz (Köfte bei Celeyne, Bimb bei geedinho), Luft-Buff so lange aus."
+        }
+      }
     }
   ]
 }

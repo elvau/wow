@@ -28,8 +28,15 @@
 ### Veröffentlichung
 
 - [x] **PUB-01**: GitHub Action prüft die Daten bei jedem Push
-- [ ] **PUB-02**: Seite läuft öffentlich auf GitHub Pages (wartet auf Danis Freigabe)
+- [x] **PUB-02**: Seite läuft öffentlich auf GitHub Pages
 - [x] **PUB-03**: README erklärt Raidleitern, wie sie Einteilungen ändern
+
+### Totems
+
+- [x] **TOTEM-01**: Totemkatalog mit Element und Reichweite (Raid/Gruppe/Gegner) in `buffs.json`
+- [x] **TOTEM-02**: Standard-Totemplan pro Schamane und Kader, Steinhaut in Tankgruppen
+- [x] **TOTEM-03**: Totemwechsel pro Boss (Resi-Totems, Erdstoß, Erdung) in `kader.json` → `totemsBoss`
+- [x] **TOTEM-04**: Ansicht "Totems", Gruppentotems unter den Gruppen, eigene Totems in "Meine Aufgaben", Wechsel in den Bosskarten
 
 ## v2 Requirements
 
@@ -51,7 +58,8 @@
 | DATA-01..05 | Phase 1 | Complete |
 | BRIEF-01..09 | Phase 2 | Complete |
 | PUB-01, PUB-03 | Phase 3 | Complete |
-| PUB-02 | Phase 3 | Pending |
+| PUB-02 | Phase 3 | Complete |
+| TOTEM-01..04 | Phase 4 | Complete |
 
 ---
 *Requirements defined: 2026-12-10*

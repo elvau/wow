@@ -64,3 +64,5 @@ tr.ich td{background:rgba(201,182,255,.09)}
 .hint{background:rgba(242,196,109,.1);border-left:3px solid var(--warn);padding:10px 12px;border-radius:6px;margin-bottom:12px}
 .foot{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 @media print{nav.scroll,.controls{display:none}body{background:#fff;color:#000}.card,.boss{break-inside:avoid}}
+.tl{list-style:none;padding:0;margin:0}.tl li{padding:6px 0;border-bottom:1px solid var(--line)}.tl li:last-child{border:0}
+details.card>summary{cursor:pointer}

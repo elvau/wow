@@ -8,7 +8,8 @@ Erst die Daten mit korrekten WoW-Forever-Regeln, dann die Briefing-Seite darauf,
 
 - [x] **Phase 1: Daten und Forever-Regeln** - Kader, Buffkatalog, Hyjal-Taktiken, Erinnerungen als JSON plus Prüfskript
 - [x] **Phase 2: Briefing-Seite** - Statische Seite mit Gruppen, Buffs, Debuffs, Taktiken, Erinnerungen und "Ich bin"-Sicht
-- [ ] **Phase 3: Veröffentlichung** - Prüf-Action, GitHub Pages, Anleitung für Raidleiter
+- [x] **Phase 3: Veröffentlichung** - Prüf-Action, GitHub Pages, Anleitung für Raidleiter
+- [x] **Phase 4: Totem-Plan** - Schamanen-Totems pro Element, Raid oder Gruppe, Wechsel pro Boss
 
 ## Phase Details
 
@@ -48,7 +49,21 @@ Plans:
 **Plans**: 1 plan
 
 Plans:
-- [ ] 03-01: Workflows, README; Pages aktivieren nach Freigabe
+- [x] 03-01: Workflows, README; Pages aktiviert
+
+### Phase 4: Totem-Plan
+**Goal**: Jeder Schamane weiß, welches Totem er pro Element stellt und wann er für einen Boss wechselt
+**Depends on**: Phase 2
+**Requirements**: TOTEM-01, TOTEM-02, TOTEM-03, TOTEM-04
+**Success Criteria** (what must be TRUE):
+  1. Jedes Forever-Totem ist mit Element und Reichweite (Raid, Gruppe, Gegner) aus Wowhead Forever belegt
+  2. Steinhaut steht in jeder Tankgruppe
+  3. Resi-Totems sind pro Boss einem Schamanen zugeteilt
+  4. Prüfskript fängt falsches Element oder Nicht-Schamanen ab
+**Plans**: 1 plan
+
+Plans:
+- [x] 04-01: Totemkatalog, Plan pro Kader, Bosswechsel, Ansicht
 
 ## Progress
 
@@ -56,4 +71,5 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Daten und Forever-Regeln | 1/1 | Complete | 2026-12-10 |
 | 2. Briefing-Seite | 1/1 | Complete | 2026-12-10 |
-| 3. Veröffentlichung | 0/1 | In progress | - |
+| 3. Veröffentlichung | 1/1 | Complete | 2026-12-10 |
+| 4. Totem-Plan | 1/1 | Complete | 2026-12-10 |

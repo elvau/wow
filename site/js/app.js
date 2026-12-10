@@ -73,11 +73,14 @@
   }
 
   function gruppenBuffs(k, gruppe, nr) {
-    return D.buffs.buffs.filter((b) => b.kat === "gruppe").map((b) => {
+    const totemListe = gruppe.filter((p) => (k.totems || {})[p.name]).flatMap((p) => Object.values(k.totems[p.name])
+      .filter((t) => { const i = (D.buffs.totems || []).find((x) => x.de === t); return i && i.reichweite === "Gruppe"; })
+      .map((t) => "<b>" + esc(kurz(t)) + "</b> (" + esc(p.name) + ")"));
+    return totemListe.concat(D.buffs.buffs.filter((b) => b.kat === "gruppe" && !["mspring", "mtide"].includes(b.id)).map((b) => {
       const text = k.einteilung[b.id] || "";
       const wer = gruppe.filter((p) => nennt(text, p.name));
       return wer.length ? "<b>" + esc(b.de) + "</b> (" + esc(wer.map((p) => p.name).join(", ")) + ")" : "";
-    }).filter(Boolean);
+    }).filter(Boolean));
   }
 
   function zähle(k, kats) {
@@ -130,6 +133,8 @@
       '<p class="lead">' + esc(p.name) + " · " + esc(p.klasse) + " " + esc(p.spec) + " · " + esc(ROLLE[p.rolle]) + (gNr >= 0 ? " · Gruppe " + (gNr + 1) : " · Ersatzbank") + "</p>" +
       '<div class="mine">' +
       '<div class="card"><h3>Buffs und Debuffs von dir</h3>' + (aufgaben.length ? "<ul>" + aufgaben.map((b) => "<li><b>" + esc(b.de) + "</b>: " + esc(k.einteilung[b.id]) + "</li>").join("") + "</ul>" : '<p class="note">Keine feste Einteilung.</p>') + "</div>" +
+      ((k.totems || {})[p.name] ? '<div class="card"><h3>Deine Totems</h3><ul>' + ELEMENTE.map(([id, lab]) => "<li><b>" + lab + ":</b> " + totemZelle(k.totems[p.name][id]) + "</li>").join("") + "</ul>" +
+        D.raid.bosse.filter((b) => totemWechsel(k, b.id, p.name)).map((b) => '<p style="margin:10px 0 0"><b>' + esc(b.name) + "</b></p>" + totemWechsel(k, b.id, p.name)).join("") + "</div>" : "") +
       '<div class="card"><h3>Deine Gruppe bekommt</h3>' + (gruppe.length ? "<ul>" + gruppe.map((x) => "<li>" + x + "</li>").join("") + "</ul>" : '<p class="note">Keine Gruppenbuffs eingeteilt.</p>') + "</div>" +
       '<div class="card"><h3>Als ' + esc(ROLLE[p.rolle]) + " pro Boss</h3><ul>" + bossTipps + "</ul></div>" +
       "</div></div></section>";
@@ -189,9 +194,49 @@
         '<div class="bbody"><div><ul class="mech">' + b.mechaniken.map((m) => "<li><b>" + esc(m.name) + "</b>" + esc(m.tun) + "</li>").join("") + "</ul></div>" +
         '<div class="roles">' + (b.achtung ? '<div class="warn"><b>Achtung:</b> ' + esc(b.achtung) + "</div>" : "") +
         rolle("tank", "Tanks", b.tank) + rolle("heal", "Heiler", b.heal) + rolle("dps", "DPS", b.dps) +
+        (totemWechsel(k, b.id) ? '<div class="role"><h4>Totems ' + esc(k.name) + "</h4>" + totemWechsel(k, b.id) + "</div>" : "") +
         (notiz[b.id] ? '<div class="role"><h4>Einteilung ' + esc(k.name) + "</h4>" + esc(notiz[b.id]) + "</div>" : "") +
         "</div></div></details>").join("") +
       '<p class="note">Quelle: ' + esc(raid.quelle).replace(/(https:\/\/\S+)/, '<a href="$1">$1</a>') + "</p>" +
+      "</div></section>";
+  }
+
+  const ELEMENTE = [["erde", "Erde"], ["feuer", "Feuer"], ["wasser", "Wasser"], ["luft", "Luft"]];
+  const totemInfo = (name) => (D.buffs.totems || []).find((t) => t.de === name);
+  const kurz = (name) => { const t = totemInfo(name); return t && t.kurz ? t.kurz : name; };
+  function totemZelle(name) {
+    if (!name) return "–";
+    const t = totemInfo(name);
+    const rw = t ? t.reichweite : "";
+    const cl = rw === "Raid" ? "ok" : rw === "Gruppe" ? "open" : "opt";
+    return esc(kurz(name)) + (rw ? ' <span class="chip ' + cl + '">' + esc(rw) + "</span>" : "");
+  }
+  const gruppeVon = (k, name) => k.gruppen.findIndex((g) => g.some((p) => p.name === name)) + 1;
+  function totemWechsel(k, bossId, nurName) {
+    const w = (k.totemsBoss || {})[bossId];
+    if (!w) return "";
+    const zeilen = Object.keys(w).filter((n) => n !== "notiz" && (!nurName || n === nurName)).map((n) =>
+      "<li><b>" + esc(n) + ":</b> " + ELEMENTE.filter(([id]) => w[n][id]).map(([id, lab]) => esc(lab) + " → " + esc(kurz(w[n][id]))).join(", ") + "</li>");
+    if (!zeilen.length) return "";
+    return "<ul>" + zeilen.join("") + "</ul>" + (w.notiz && !nurName ? '<p class="note">' + esc(w.notiz) + "</p>" : "");
+  }
+
+  function totems(k) {
+    const plan = k.totems || {};
+    const namen = Object.keys(plan);
+    if (!namen.length && !(D.buffs.totems || []).length) return "";
+    const p = ichSpieler(k);
+    const zeilen = namen.map((n) => '<tr class="' + (p && p.name === n ? "ich" : "") + '"><td><b>' + esc(n) + '</b><span class="en">Gruppe ' + (gruppeVon(k, n) || "?") + "</span></td>" +
+      ELEMENTE.map(([id]) => "<td>" + totemZelle(plan[n][id]) + "</td>").join("") + "</tr>").join("");
+    const wechsel = D.raid.bosse.filter((b) => (k.totemsBoss || {})[b.id]).map((b) =>
+      '<div class="card"><h3>' + esc(b.name) + "</h3>" + totemWechsel(k, b.id) + "</div>").join("");
+    const katalog = ELEMENTE.map(([id, lab]) => '<div class="card"><h3>' + esc(lab) + '</h3><ul class="tl">' +
+      D.buffs.totems.filter((t) => t.element === lab).map((t) => "<li>" + totemZelle(t.de) + '<span class="en">' + esc(t.wofuer) + "</span></li>").join("") + "</ul></div>").join("");
+    return '<section class="band" id="totems"><div class="wrap"><h2>Totems</h2>' +
+      '<p class="lead">Grün wirkt auf den ganzen Raid, gelb nur auf die eigene Gruppe. Gruppentotems stehen deshalb dort, wo sie gebraucht werden: Steinhaut bei den Tanks, Manaquelle bei Heilern und Castern.</p>' +
+      '<div class="card" style="padding:4px 8px;overflow-x:auto"><table><thead><tr><th>Schamane</th><th>Erde</th><th>Feuer</th><th>Wasser</th><th>Luft</th></tr></thead><tbody>' + zeilen + "</tbody></table></div>" +
+      (wechsel ? '<h3 style="margin:22px 0 8px">Wechsel pro Boss</h3><div class="mine">' + wechsel + "</div>" : "") +
+      '<details class="card" style="margin-top:16px"><summary><b>Regeln und alle Totems</b></summary><ul>' + (D.buffs.totemRegeln || []).map((r) => "<li>" + esc(r) + "</li>").join("") + '</ul><div class="groups" style="margin-top:12px">' + katalog + "</div></details>" +
       "</div></section>";
   }
 
@@ -217,7 +262,7 @@
   function render() {
     const k = kader();
     kopf(k);
-    $("#app").innerHTML = meins(k) + gruppen(k) + buffs(k) + taktiken(k) + erinnerungen() + regeln();
+    $("#app").innerHTML = meins(k) + gruppen(k) + buffs(k) + totems(k) + taktiken(k) + erinnerungen() + regeln();
     $("#foot").innerHTML = "Daten ändern: <a href=\"" + REPO + "kader.json\">kader.json</a> (Gruppen und Einteilung), " +
       "<a href=\"" + REPO + "buffs.json\">buffs.json</a> (Buff-Regeln), <a href=\"" + REPO + D.raid.id + ".json\">" + esc(D.raid.id) + ".json</a> (Taktiken), " +
       "<a href=\"" + REPO + "erinnerungen.json\">erinnerungen.json</a>. Stand Buffdaten " + esc(D.buffs.stand) + ".";
