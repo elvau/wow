@@ -1,0 +1,387 @@
+{
+  "stand": "10.12.2026",
+  "kader": [
+    {
+      "id": "imba",
+      "name": "Raid Imba",
+      "tag": "Donnerstag",
+      "uhrzeit": "20:00",
+      "raid": "hyjal",
+      "gruppen": [
+        [
+          {
+            "name": "Imbawarrior",
+            "klasse": "Krieger",
+            "spec": "Schutz",
+            "rolle": "T"
+          },
+          {
+            "name": "Werrok",
+            "klasse": "Krieger",
+            "spec": "Furor",
+            "rolle": "D"
+          },
+          {
+            "name": "Soza",
+            "klasse": "Krieger",
+            "spec": "Furor",
+            "rolle": "D"
+          },
+          {
+            "name": "panzerhorst",
+            "klasse": "Schurke",
+            "spec": "Kampf",
+            "rolle": "D"
+          },
+          {
+            "name": "Tobbi",
+            "klasse": "Schurke",
+            "spec": "Kampf",
+            "rolle": "D"
+          }
+        ],
+        [
+          {
+            "name": "Rasmodar",
+            "klasse": "Paladin",
+            "spec": "Schutz",
+            "rolle": "T"
+          },
+          {
+            "name": "Reidmylips",
+            "klasse": "Jäger",
+            "spec": "Treffsicherheit",
+            "rolle": "D"
+          },
+          {
+            "name": "Karuko",
+            "klasse": "Druide",
+            "spec": "Wildheit",
+            "rolle": "D"
+          },
+          {
+            "name": "Micky.",
+            "klasse": "Druide",
+            "spec": "Wildheit",
+            "rolle": "D"
+          },
+          {
+            "name": "KALLE",
+            "klasse": "Schamane",
+            "spec": "Verstärkung",
+            "rolle": "D"
+          }
+        ],
+        [
+          {
+            "name": "thord",
+            "klasse": "Priester",
+            "spec": "Heilig",
+            "rolle": "H"
+          },
+          {
+            "name": "Grayze / Sven",
+            "klasse": "Jäger",
+            "spec": "Treffsicherheit",
+            "rolle": "D"
+          },
+          {
+            "name": "spalding",
+            "klasse": "Magier",
+            "spec": "Arkan",
+            "rolle": "D"
+          },
+          {
+            "name": "Megumin | Barramundi",
+            "klasse": "Magier",
+            "spec": "Arkan",
+            "rolle": "D"
+          },
+          {
+            "name": "HolyDeMoly",
+            "klasse": "Schamane",
+            "spec": "Verstärkung",
+            "rolle": "D"
+          }
+        ],
+        [
+          {
+            "name": "Deniizz",
+            "klasse": "Schurke",
+            "spec": "Meucheln",
+            "rolle": "D"
+          },
+          {
+            "name": "Liy0n | Emre",
+            "klasse": "Priester",
+            "spec": "Schatten",
+            "rolle": "D"
+          },
+          {
+            "name": "Schimmelmann",
+            "klasse": "Druide",
+            "spec": "Wiederherstellung",
+            "rolle": "H"
+          },
+          {
+            "name": "Fubi",
+            "klasse": "Schamane",
+            "spec": "Wiederherstellung",
+            "rolle": "H"
+          },
+          {
+            "name": "Riole",
+            "klasse": "Paladin",
+            "spec": "Heilig",
+            "rolle": "H"
+          }
+        ]
+      ],
+      "ersatz": [
+        {
+          "name": "Donjon",
+          "klasse": "Jäger",
+          "spec": "Treffsicherheit",
+          "rolle": "D"
+        }
+      ],
+      "einteilung": {
+        "bshout": "Werrok",
+        "gotw": "Schimmelmann",
+        "crit": "Micky. (Bär/Katze), Karuko als Ersatz",
+        "trueshot": "Reidmylips",
+        "soe": "KALLE (Gruppe 2)",
+        "goa": "HolyDeMoly (Gruppe 3)",
+        "wf": "KALLE (Gruppe 2)",
+        "ft": "Nicht nötig, Windzorn läuft",
+        "ab": "spalding",
+        "fort": "thord",
+        "spirit": "Liy0n | Emre",
+        "shprot": "thord",
+        "kings": "Riole: alle Klassen",
+        "might": "Rasmodar: Krieger, Schurken, Jäger, Druiden",
+        "wisdom": "Rasmodar: Magier, Priester, Schamanen, Paladine",
+        "resaura": "Rasmodar je nach Boss",
+        "restotem": "",
+        "aotw": "",
+        "mspring": "Fubi (Gruppe 4)",
+        "mtide": "",
+        "auras": "Rasmodar Andacht (G2), Riole Konzentration (G4)",
+        "bpact": "",
+        "ve": "Liy0n | Emre (Gruppe 4)",
+        "darkinsp": "",
+        "sunder": "Imbawarrior + alle Krieger",
+        "expose": "Nicht nutzen, Sunder läuft",
+        "ff": "Karuko",
+        "cor": "",
+        "coe": "",
+        "mark": "Reidmylips",
+        "jud": "Rasmodar Weisheit, Riole Kreuzfahrer",
+        "demo": "Imbawarrior",
+        "tc": "Imbawarrior",
+        "is": "",
+        "cow": ""
+      },
+      "hinweise": [],
+      "taktik": {}
+    },
+    {
+      "id": "lilly",
+      "name": "Raid Lilly",
+      "tag": "Donnerstag",
+      "uhrzeit": "20:00",
+      "raid": "hyjal",
+      "gruppen": [
+        [
+          {
+            "name": "Celeyne",
+            "klasse": "Krieger",
+            "spec": "Schutz",
+            "rolle": "T"
+          },
+          {
+            "name": "LeckerDöni",
+            "klasse": "Krieger",
+            "spec": "Furor",
+            "rolle": "D"
+          },
+          {
+            "name": "Soarea",
+            "klasse": "Krieger",
+            "spec": "Furor",
+            "rolle": "D"
+          },
+          {
+            "name": "Quisby",
+            "klasse": "Schurke",
+            "spec": "Meucheln",
+            "rolle": "D"
+          },
+          {
+            "name": "Köfte",
+            "klasse": "Schamane",
+            "spec": "Verstärkung",
+            "rolle": "D"
+          }
+        ],
+        [
+          {
+            "name": "geedinho",
+            "klasse": "Paladin",
+            "spec": "Schutz",
+            "rolle": "T"
+          },
+          {
+            "name": "Jigen",
+            "klasse": "Schurke",
+            "spec": "Kampf",
+            "rolle": "D"
+          },
+          {
+            "name": "Freto",
+            "klasse": "Jäger",
+            "spec": "Treffsicherheit",
+            "rolle": "D"
+          },
+          {
+            "name": "makes",
+            "klasse": "Druide",
+            "spec": "Wächter",
+            "rolle": "T"
+          },
+          {
+            "name": "Bimb | Timo",
+            "klasse": "Schamane",
+            "spec": "Verstärkung",
+            "rolle": "D"
+          }
+        ],
+        [
+          {
+            "name": "Majoda",
+            "klasse": "Druide",
+            "spec": "Gleichgewicht",
+            "rolle": "D"
+          },
+          {
+            "name": "Tinjo",
+            "klasse": "Magier",
+            "spec": "Feuer",
+            "rolle": "D"
+          },
+          {
+            "name": "Spiffo",
+            "klasse": "Magier",
+            "spec": "Arkan",
+            "rolle": "D"
+          },
+          {
+            "name": "Krookd",
+            "klasse": "Hexenmeister",
+            "spec": "Gebrechen",
+            "rolle": "D"
+          },
+          {
+            "name": "elvau",
+            "klasse": "Schamane",
+            "spec": "Verstärkung",
+            "rolle": "D"
+          }
+        ],
+        [
+          {
+            "name": "Niralta / JayP",
+            "klasse": "Druide",
+            "spec": "Wiederherstellung",
+            "rolle": "H"
+          },
+          {
+            "name": "Peppimaus",
+            "klasse": "Priester",
+            "spec": "Disziplin",
+            "rolle": "H"
+          },
+          {
+            "name": "Baxi",
+            "klasse": "Priester",
+            "spec": "Schatten",
+            "rolle": "D"
+          },
+          {
+            "name": "Alani",
+            "klasse": "Priester",
+            "spec": "Heilig",
+            "rolle": "H"
+          },
+          {
+            "name": "barty",
+            "klasse": "Schamane",
+            "spec": "Wiederherstellung",
+            "rolle": "H"
+          }
+        ]
+      ],
+      "ersatz": [
+        {
+          "name": "Keeto/Nickol/Patrick",
+          "klasse": "Magier",
+          "spec": "Arkan",
+          "rolle": "D"
+        },
+        {
+          "name": "Ylva Hammerherz",
+          "klasse": "Krieger",
+          "spec": "Schutz",
+          "rolle": "T"
+        },
+        {
+          "name": "POMPYRO | POMPY",
+          "klasse": "Priester",
+          "spec": "Heilig",
+          "rolle": "H"
+        }
+      ],
+      "einteilung": {
+        "bshout": "LeckerDöni",
+        "gotw": "Niralta / JayP",
+        "crit": "makes (Bär) oder Majoda (Mondkin), einer reicht",
+        "trueshot": "Freto",
+        "soe": "Köfte (Gruppe 1)",
+        "goa": "Bimb | Timo (Gruppe 2)",
+        "wf": "Köfte (Gruppe 1)",
+        "ft": "Nicht nötig, Windzorn läuft",
+        "ab": "Spiffo",
+        "fort": "Alani",
+        "spirit": "Peppimaus (kommt später, bis dahin Baxi)",
+        "shprot": "Alani",
+        "kings": "geedinho: alle Klassen",
+        "might": "",
+        "wisdom": "",
+        "resaura": "geedinho je nach Boss",
+        "restotem": "",
+        "aotw": "",
+        "mspring": "elvau (Gruppe 3), barty (Gruppe 4)",
+        "mtide": "",
+        "auras": "geedinho Andacht (G2)",
+        "bpact": "Krookd (Gruppe 3)",
+        "ve": "Baxi (Gruppe 4)",
+        "darkinsp": "",
+        "sunder": "Celeyne + alle Krieger",
+        "expose": "Nicht nutzen, Sunder läuft",
+        "ff": "makes",
+        "cor": "",
+        "coe": "Krookd",
+        "mark": "Freto",
+        "jud": "geedinho Weisheit",
+        "demo": "Celeyne",
+        "tc": "Celeyne",
+        "is": "Majoda",
+        "cow": ""
+      },
+      "hinweise": [
+        "Peppimaus kommt später, bis dahin übernimmt Baxi Willenskraft."
+      ],
+      "taktik": {}
+    }
+  ]
+}

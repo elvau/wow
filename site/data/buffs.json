@@ -1,0 +1,64 @@
+{
+  "stand": "10.12.2026",
+  "quelle": "Recherche zu WoW Forever (Patchnotes, Hotfixes bis 8.12.2026, Fanseiten) plus Korrekturen aus dem Raid. Wo sich Quellen widersprechen, gilt die Erfahrung im Spiel.",
+  "kategorien": [
+    { "id": "raid", "titel": "Raidweite Buffs", "text": "Wirken auf den ganzen Raid. Einer pro Raid reicht." },
+    { "id": "klasse", "titel": "Paladin-Segen", "text": "Große Segen wirken auf eine Klasse. Jeder Paladin gibt pro Spieler nur einen Segen." },
+    { "id": "gruppe", "titel": "Gruppenbuffs", "text": "Wirken nur auf die eigene Gruppe. Die Gruppenaufstellung entscheidet, wer sie bekommt." },
+    { "id": "boss", "titel": "Debuffs auf dem Boss", "text": "Helfen dem ganzen Raid." },
+    { "id": "tank", "titel": "Debuffs für die Tanks", "text": "Senken den Schaden auf die Tanks." }
+  ],
+  "buffs": [
+    { "id": "bshout", "kat": "raid", "de": "Schlachtruf", "en": "Battle Shout", "klassen": ["Krieger"], "hinweis": "Raidweit. Ein Krieger reicht. Verbesserter Schlachtruf ist eingebaut." },
+    { "id": "gotw", "kat": "raid", "de": "Gabe der Wildnis", "en": "Gift of the Wild", "klassen": ["Druide"] },
+    { "id": "crit", "kat": "raid", "de": "Rudelführer / Mondkin-Aura", "en": "Leader of the Pack / Moonkin Aura", "klassen": ["Druide"], "specs": ["Wildheit", "Wächter", "Gleichgewicht"], "hinweis": "In Forever derselbe Buff: 3 % Krit raidweit. Beide stapeln nicht, ein Druide in Bär, Katze oder Mondkin reicht." },
+    { "id": "trueshot", "kat": "raid", "de": "Aura des Volltreffers", "en": "Trueshot Aura", "klassen": ["Jäger"], "specs": ["Treffsicherheit"], "hinweis": "Raidweit, 90 Fernkampf-Angriffskraft." },
+    { "id": "soe", "kat": "raid", "de": "Totem der Erdstärke", "en": "Strength of Earth Totem", "klassen": ["Schamane"], "hinweis": "Erde. Raidweit in 30 m." },
+    { "id": "goa", "kat": "raid", "de": "Totem der luftgleichen Anmut", "en": "Grace of Air Totem", "klassen": ["Schamane"], "hinweis": "Luft. Braucht einen anderen Schamanen als Windzorn." },
+    { "id": "wf", "kat": "raid", "de": "Totem des Windzorns", "en": "Windfury Totem", "klassen": ["Schamane"], "hinweis": "Luft. Raidweit, stapelt mit Waffen-Verzauberungen." },
+    { "id": "ft", "kat": "raid", "de": "Totem der Flammenzunge", "en": "Flametongue Totem", "klassen": ["Schamane"], "optional": true, "hinweis": "Feuer. Stapelt nicht mit Windzorn, nur sinnvoll ohne Windzorn." },
+    { "id": "ab", "kat": "raid", "de": "Arkane Brillanz", "en": "Arcane Brilliance", "klassen": ["Magier"] },
+    { "id": "fort", "kat": "raid", "de": "Gebet der Seelenstärke", "en": "Prayer of Fortitude", "klassen": ["Priester"], "hinweis": "Verbesserte Seelenstärke ist eingebaut." },
+    { "id": "spirit", "kat": "raid", "de": "Gebet der Willenskraft", "en": "Prayer of Spirit", "klassen": ["Priester"], "hinweis": "Göttlicher Willen ist Grundfähigkeit jedes Priesters." },
+    { "id": "shprot", "kat": "raid", "de": "Gebet des Schattenschutzes", "en": "Prayer of Shadow Protection", "klassen": ["Priester"] },
+    { "id": "resaura", "kat": "raid", "de": "Resistenzaura (Feuer, Frost, Schatten)", "en": "Resistance Aura", "klassen": ["Paladin"], "optional": true, "hinweis": "Raidweit in 30 m. Je nach Boss." },
+    { "id": "restotem", "kat": "raid", "de": "Widerstandstotems (Feuer, Frost, Natur)", "en": "Resistance Totems", "klassen": ["Schamane"], "optional": true, "hinweis": "Raidweit. Je nach Boss, kostet das Element-Slot." },
+    { "id": "aotw", "kat": "raid", "de": "Aspekt der Wildnis", "en": "Aspect of the Wild", "klassen": ["Jäger"], "optional": true, "hinweis": "Naturresistenz, raidweit in 30 m. Je nach Boss." },
+
+    { "id": "kings", "kat": "klasse", "de": "Großer Segen der Könige", "en": "Greater Blessing of Kings", "klassen": ["Paladin"], "hinweis": "Jeder Paladin hat Könige als Grundfähigkeit." },
+    { "id": "might", "kat": "klasse", "de": "Großer Segen der Macht", "en": "Greater Blessing of Might", "klassen": ["Paladin"], "optional": true, "hinweis": "Braucht einen zweiten Paladin, wenn Könige schon läuft." },
+    { "id": "wisdom", "kat": "klasse", "de": "Großer Segen der Weisheit", "en": "Greater Blessing of Wisdom", "klassen": ["Paladin"], "optional": true, "hinweis": "Braucht einen zweiten Paladin, wenn Könige schon läuft." },
+
+    { "id": "mspring", "kat": "gruppe", "de": "Totem der Manaquelle", "en": "Mana Spring Totem", "klassen": ["Schamane"], "hinweis": "Wasser. Nur Gruppe, gehört in Heiler- und Castergruppen." },
+    { "id": "mtide", "kat": "gruppe", "de": "Totem der Manaflut", "en": "Mana Tide Totem", "klassen": ["Schamane"], "specs": ["Wiederherstellung"], "optional": true, "hinweis": "Wasser, nur Gruppe." },
+    { "id": "auras", "kat": "gruppe", "de": "Andachts-, Konzentrations- oder Vergeltungsaura", "en": "Devotion / Concentration / Retribution Aura", "klassen": ["Paladin"], "hinweis": "Nur Gruppe. Jeder Paladin eine Aura." },
+    { "id": "bpact", "kat": "gruppe", "de": "Blutpakt", "en": "Blood Pact", "klassen": ["Hexenmeister"], "hinweis": "Wichtel muss draußen sein. Nur Gruppe." },
+    { "id": "ve", "kat": "gruppe", "de": "Vampirumarmung", "en": "Vampiric Embrace", "klassen": ["Priester"], "specs": ["Schatten"], "hinweis": "Heilt die Gruppe um 10 % des Schattenschadens." },
+    { "id": "darkinsp", "kat": "gruppe", "de": "Dunkle Inspiration", "en": "Dark Inspiration", "klassen": ["Priester"], "specs": ["Schatten"], "optional": true, "hinweis": "Willenskraft für die Gruppe. Stapelt nicht mit einem zweiten Schattenpriester in derselben Gruppe." },
+
+    { "id": "sunder", "kat": "boss", "de": "Rüstung zerreißen", "en": "Sunder Armor", "klassen": ["Krieger"], "hinweis": "5 Stapel." },
+    { "id": "expose", "kat": "boss", "de": "Rüstung schwächen", "en": "Expose Armor", "klassen": ["Schurke"], "optional": true, "hinweis": "Ersetzt 5 Sunder. Nicht beides." },
+    { "id": "ff", "kat": "boss", "de": "Feenfeuer", "en": "Faerie Fire", "klassen": ["Druide"] },
+    { "id": "cor", "kat": "boss", "de": "Fluch der Tollkühnheit", "en": "Curse of Recklessness", "klassen": ["Hexenmeister"], "optional": true, "hinweis": "Senkt Rüstung. Jeder Hexer nur ein Fluch pro Ziel, also zweiter Hexer nötig." },
+    { "id": "coe", "kat": "boss", "de": "Fluch der Elemente", "en": "Curse of the Elements", "klassen": ["Hexenmeister"], "hinweis": "Mehr Magieschaden für alle Caster." },
+    { "id": "mark", "kat": "boss", "de": "Mal des Jägers", "en": "Hunter's Mark", "klassen": ["Jäger"], "hinweis": "90 Fernkampf-Angriffskraft." },
+    { "id": "jud", "kat": "boss", "de": "Richturteile (Weisheit, Licht, Kreuzfahrer)", "en": "Judgements", "klassen": ["Paladin"], "hinweis": "Jeder Paladin hält ein Richturteil aufrecht." },
+
+    { "id": "demo", "kat": "tank", "de": "Demoralisierender Ruf / Gebrüll", "en": "Demoralizing Shout / Roar", "klassen": ["Krieger", "Druide"] },
+    { "id": "tc", "kat": "tank", "de": "Donnerknall", "en": "Thunder Clap", "klassen": ["Krieger"], "hinweis": "20 % langsamere Angriffe." },
+    { "id": "is", "kat": "tank", "de": "Insektenschwarm", "en": "Insect Swarm", "klassen": ["Druide"], "specs": ["Gleichgewicht"], "optional": true, "hinweis": "2 % weniger Trefferchance." },
+    { "id": "cow", "kat": "tank", "de": "Fluch der Schwäche", "en": "Curse of Weakness", "klassen": ["Hexenmeister"], "optional": true, "hinweis": "Nur wenn ein Hexer frei ist." }
+  ],
+  "nurAnwender": [
+    "Schattenwirken (Priester)",
+    "Verbessertes Versengen und Winterkälte (Magier)",
+    "Verbesserter Schattenblitz (Hexenmeister)",
+    "Sturmschlag (Schamane)"
+  ],
+  "gibtEsNicht": [
+    "Segen und Großer Segen der Rettung, Massenrettung",
+    "Segen des Lichts, Segen des Refugiums, Heiligkeitsaura",
+    "Totem der beruhigenden Winde",
+    "Fluch der Schatten"
+  ]
+}
