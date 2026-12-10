@@ -43,3 +43,12 @@ Blessing of Salvation (1038), Greater Blessing of Salvation (25895), Blessing of
 - 20 Spieler, 13 Bosse, wöchentlicher Reset, keine Einstimmung.
 - Reihenfolge laut Video: Bandalar → Old Gloomlurker → drei Flügel frei wählbar (Untot: Gharalis, Kathris · Schnee: Anara, Minderel, Stillwind · Dritter: Ancient of Decay, Time-Lost Battalion, Sylvestris) → Council of Thorns → Nythus → The Wild King.
 - Taktiken stehen in `site/data/hyjal.json`.
+
+## Totems (geprüft 2026-12-10)
+
+| Element | Raidweit | Nur Gruppe | Gegner |
+|---------|----------|------------|--------|
+| Erde | Erdstärke | Steinhaut, Erdstoß | Erdbindung, Steinklaue |
+| Feuer | Flammenzunge, Frostwiderstand | – | Verbrennung, Magma, Feuernova |
+| Wasser | Feuerwiderstand | Manaquelle, Manaflut, Heilender Fluss, Gift-/Krankheitsreinigung | – |
+| Luft | Windzorn, Luftgleiche Anmut, Naturwiderstand | Erdung, Windmauer | – |
