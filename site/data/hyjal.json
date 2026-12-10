@@ -1,0 +1,214 @@
+{
+  "id": "hyjal",
+  "name": "Hyjal Summit",
+  "spieler": 20,
+  "stand": "10.12.2026",
+  "quelle": "Zusammengefasst aus dem Progress-Video von Shindigg (Gilde Progress, Full Clear am 9.12.2026): https://www.youtube.com/watch?v=itCVJvogAM0 – ergänzt um datamined Zauberdaten. Nach euren eigenen Kills anpassen.",
+  "ablauf": "Bandalar und Old Gloomlurker zuerst. Danach drei Flügel in freier Reihenfolge. Erst wenn alle drei Flügel klar sind, geht es zu Council, Nythus und dem Wild King.",
+  "allgemein": [
+    "Viele Debuffs sind dispelbar, aber nicht immer sofort: bei manchen Bossen erst dispellen, wenn der Spieler vom Raid weg ist.",
+    "Hat ein Tank einen fiesen Debuff, ist das fast immer ein Tankwechsel.",
+    "Naturresistenz lohnt sich beim Wild King (Aspekt der Wildnis, Naturresistenz-Totem).",
+    "Sprint, Freiheitstränke und Bewegungsfähigkeiten bereithalten (Anara, Tracker Stillwind)."
+  ],
+  "fluegel": [
+    { "id": "start", "name": "Eingang" },
+    { "id": "untot", "name": "Untoten-Flügel (Wasserfall)" },
+    { "id": "schnee", "name": "Schnee-Flügel" },
+    { "id": "wald", "name": "Dritter Flügel" },
+    { "id": "ende", "name": "Finale" }
+  ],
+  "bosse": [
+    {
+      "id": "bandalar", "name": "Bandalar", "fluegel": "start",
+      "kurz": "Einfacher Einstieg. Treants einsammeln und wegbomben, Blitz-Debuff aus dem Raid tragen.",
+      "mechaniken": [
+        { "name": "Treants", "tun": "Ein Tank sammelt sie ein und zieht sie zum Boss, dann AoE." },
+        { "name": "Wurzeln", "tun": "Sofort dispellen." },
+        { "name": "Heaven's Wrath", "tun": "Drei Spieler bekommen einen Blitz-Debuff. Sofort aus dem Raid laufen, sonst Schaden an allen in der Nähe." }
+      ],
+      "tank": "Ein Tank auf Boss, einer auf die Treants.",
+      "heal": "Wurzeln sofort dispellen.",
+      "dps": "Treants per AoE am Boss töten.",
+      "achtung": "Heaven's Wrath: raus aus dem Raid."
+    },
+    {
+      "id": "gloomlurker", "name": "Old Gloomlurker", "fluegel": "start",
+      "kurz": "Patrouilliert im Sumpf. Sicht stark eingeschränkt, Adds getrennt vom Boss tanken.",
+      "mechaniken": [
+        { "name": "Eingeschränkte Sicht", "tun": "Man sieht nur einen kleinen Umkreis. Zwei Gruppen bilden, jede mit eigenen Heilern." },
+        { "name": "Adds", "tun": "Getrennt vom Boss tanken und schnell töten, sonst heilt oder verstärkt sich der Boss." },
+        { "name": "Renewing Fog", "tun": "Heilt Gegner in der Nähe um 10 % pro Sekunde (Datamining). Boss nicht im Nebel stehen lassen." }
+      ],
+      "tank": "Offtank nimmt dauerhaft die Adds.",
+      "heal": "Jede Gruppe hat eigene Heiler, ihr seht die andere Gruppe nicht.",
+      "dps": "Wenig Leben: Boss schnell runter, Adds nebenher töten.",
+      "achtung": "Nicht zu nah an den Sumpf, sonst Pull aus Versehen."
+    },
+    {
+      "id": "gharalis", "name": "Gharalis the Abyssal", "fluegel": "untot",
+      "kurz": "Krokodil. Erst Perlen holen, dann im Kreis ziehen. Grünen Debuff im Wasser abwaschen.",
+      "mechaniken": [
+        { "name": "Perlen (Vorbereitung)", "tun": "Drei Perlen aus dem Wasser auf die Sockel bringen, je etwa 1 Minute Zeit. Fische im Wasser nicht ziehen, sie zerlegen Tanks: Jägertiere lenken sie weg, andere holen die Perlen. Fische sehen Verstohlenheit." },
+        { "name": "Säurepfützen", "tun": "Entstehen vor dem Krokodil. Boss im Kreis durch den Raum ziehen." },
+        { "name": "Raidweiter DoT", "tun": "Nicht dispelbar, durchheilen." },
+        { "name": "Reeking Miasma (grün)", "tun": "Nur im Wasser abwaschbar: kurz ins Wasser laufen, dann zurück." },
+        { "name": "Geist-Phase", "tun": "Bei 0 % Krokodil kommt ein Geist (Kathris) heraus, etwa 30 s angreifbar. Laut Video bis 40 % schaffen, sonst steht das Krokodil wieder auf. Cooldowns für diese Phase." },
+        { "name": "Rotting Spit", "tun": "Natur-DoT (Datamining)." }
+      ],
+      "tank": "Krokodil im Kreis ziehen, Tankwechsel möglich.",
+      "heal": "Raidweiten DoT durchheilen.",
+      "dps": "Alle Cooldowns in die Geist-Phase.",
+      "achtung": "Grüner Debuff: ab ins Wasser."
+    },
+    {
+      "id": "kathris", "name": "Kathris the Haunted", "fluegel": "untot",
+      "kurz": "Harter DPS-Check. Shriek kicken, Seelen-Klone vor dem Boss töten, Boss vor der dritten Welle töten.",
+      "mechaniken": [
+        { "name": "Shriek", "tun": "Unterbrechbar, alle 10 bis 15 s. Kick-Reihenfolge festlegen. Verpasster Kick: Raid stumm plus Fluch, sobald möglich entfluchen." },
+        { "name": "Haunt", "tun": "Raidweiter Schaden, durchheilen." },
+        { "name": "Shrouding Bolt", "tun": "Tankwechsel." },
+        { "name": "Soul Tether", "tun": "30 s Kanal. Wer im Nahkampf steht, wird gefürchtet: Nahkämpfer auf maximale Reichweite." },
+        { "name": "Soul Rip und Klone", "tun": "Erst 5, dann 8, dann 11+ Spieler. Am Ende entsteht ein Geist-Klon, der zum Boss läuft. Alle in dieselbe Richtung raus, locker zusammen ablegen, aus der Pfütze gehen, Klone per AoE töten (nicht verlangsambar, Heiliger Zorn wirkt)." }
+      ],
+      "tank": "Tankwechsel auf Shrouding Bolt.",
+      "heal": "Nur 1 bis 2 eingeteilte Dispeller, nicht wild dispellen.",
+      "dps": "Boss muss vor der dritten Klon-Welle tot sein. Klone haben Vorrang, sobald sie laufen.",
+      "achtung": "Klone dürfen den Boss nicht erreichen und müssen vor Ende des Tethers tot sein, sonst massiver Raid-DoT. Trash davor mit Kopfnuss und Gedankenbesänftigung überspringen, aber nach dem Kill auf den Vogel achten."
+    },
+    {
+      "id": "anara", "name": "Anara Chillwind", "fluegel": "schnee",
+      "kurz": "Positionstanz. Boss innen, Fernkampf außen, gemeinsam gegen den Uhrzeigersinn wandern.",
+      "mechaniken": [
+        { "name": "Lunar Mark", "tun": "Mehrere Spieler. An den Rand laufen, dann schnell dispellen. Der Dispel hinterlässt einen Stern am Boden: nicht drin stehen." },
+        { "name": "Starfall", "tun": "Trifft die Positionen von eben. Alle gemeinsam ein Stück gegen den Uhrzeigersinn gehen." },
+        { "name": "Ultimate Phase 1", "tun": "Boss springt in die Mitte, AoE und Rückstoß." },
+        { "name": "Umbral Mark (Phase 2)", "tun": "Drei Spieler, zieht Umstehende an. Weit weg ablegen, Sprint hilft." },
+        { "name": "Singularity", "tun": "Zieht den Raid heran, Berührung tötet. Weglaufen, Bewegungsfähigkeiten nutzen." }
+      ],
+      "tank": "Boss auf dem inneren Ring gegen den Uhrzeigersinn mitziehen.",
+      "heal": "Marks erst dispellen, wenn der Spieler am Rand steht.",
+      "dps": "Nahkampf mit Starfall mitwandern, Fernkampf außen.",
+      "achtung": "Zu früher Dispel tötet den Nahkampf."
+    },
+    {
+      "id": "minderel", "name": "Elder Minderel", "fluegel": "schnee",
+      "kurz": "Startet als Heilboss: Bären-NPC vollheilen. Druide der Klaue stunnen und töten.",
+      "mechaniken": [
+        { "name": "Freundlicher Bär", "tun": "Heiler heilen ihn voll, dann fällt das Schild des Bosses." },
+        { "name": "Zwei Jägerinnen", "tun": "Getrennt tanken. Ab 50 % Lunar Beam unter sich (Nahkampf raus), dann Lunar Rage: Abstand halten, andere Jägerin schlagen." },
+        { "name": "Druide der Klaue", "tun": "Nicht tankbar. Ganzer Raid wechselt, Stunkette (Kopfnuss, Fieser Trick, Erschütternder Schlag) und töten." },
+        { "name": "Eis-Plattformen", "tun": "NPCs auf den Plattformen links und rechts nur mit Fernkampf töten. Trash resettet nahe am Wasser." },
+        { "name": "Zyklon", "tun": "Boss dreht sich vorher in die Richtung. Raus aus der Richtung." },
+        { "name": "Crystallize", "tun": "10 s Stun, +25 % Feuerschaden (Datamining). Cooldowns hierfür sparen." }
+      ],
+      "tank": "Jägerinnen getrennt. Tankwechsel auf Feenfeuer-Debuff.",
+      "heal": "Erst Bär vollheilen, danach Mondfeuer-AoE durchheilen.",
+      "dps": "Eine Jägerin nach der anderen. Bären sofort per Stunkette.",
+      "achtung": "Auf die Blickrichtung für den Zyklon achten."
+    },
+    {
+      "id": "stillwind", "name": "Tracker Stillwind", "fluegel": "schnee",
+      "kurz": "Rückstoß-Boss. Wer aus dem Raum fällt, stirbt sofort, auch am Eingang.",
+      "mechaniken": [
+        { "name": "Howling Wind", "tun": "Erst leichter, dann starker Rückstoß. Rechtzeitig gegen den Wind laufen." },
+        { "name": "Multi-Shot", "tun": "Kegel auf einen Spieler. Alle nah am Boss bleiben, damit man rauskommt." },
+        { "name": "Serrated Barb", "tun": "Blutung auf zufällige Spieler, heilen." },
+        { "name": "Freezing Arrow", "tun": "Frostfallen bleiben den ganzen Kampf liegen und frieren ein. Nicht reinlaufen (bremsen aber den Rückstoß)." }
+      ],
+      "tank": "",
+      "heal": "Blutungen gegenheilen.",
+      "dps": "Nah am Boss bleiben.",
+      "achtung": "Nie Richtung Rand oder Eingang stehen."
+    },
+    {
+      "id": "ancient", "name": "Ancient of Decay", "fluegel": "wald",
+      "kurz": "Platz-Management. Debuffs am Rand ablegen, bei Putrefaction gemeinsam umziehen.",
+      "mechaniken": [
+        { "name": "Pilz-Debuff", "tun": "Erst am Rand ablegen, dann dispellen: hinterlässt Pilze. Wer reinläuft, bekommt den Debuff auch." },
+        { "name": "Putrefaction", "tun": "Ganzer Raid zieht gemeinsam an einen freien Platz." }
+      ],
+      "tank": "Trash links im Raum vor dem Pull töten, damit Platz bleibt. Tankwechsel auf Debuff.",
+      "heal": "Debuff erst dispellen, wenn der Spieler vom Raid weg ist.",
+      "dps": "Schnell: der Platz geht irgendwann aus.",
+      "achtung": "Nie im Nahkampf am Boss dispellen lassen."
+    },
+    {
+      "id": "battalion", "name": "Time-Lost Battalion", "fluegel": "wald",
+      "kurz": "Drei Bosse nacheinander: Dämonenjäger, Riese Basaltus, Drache. Bei 45 % kommt der nächste.",
+      "mechaniken": [
+        { "name": "Adds", "tun": "Jeder Boss bringt Adds mit. Offtank holt sie zum Boss, AoE." },
+        { "name": "Dämonenjäger", "tun": "Feuer am Boden: Tank zieht ihn raus. Metamorphose: verteilen, Meteore." },
+        { "name": "Basaltus", "tun": "Boulder Toss in Blickrichtung: nicht vor den Boss. Avalanche: raidweiter Rückstoß nach oben." },
+        { "name": "Drache", "tun": "Bomben-Debuff vom Raid weg tragen. Schild: Raid-Schaden und Kugeln, ausweichen und Schild durchbrechen." },
+        { "name": "Wechsel", "tun": "Bei 45 % kommt der nächste Boss, der alte wird bei 35 % immun. Danach ab 35 % alle nacheinander bis 0." }
+      ],
+      "tank": "Offtank immer bereit für den nächsten Boss. Der Dämonenjäger kehrt mit alter Bedrohung zurück (bei den Heilern!).",
+      "heal": "Die Schild-Phase des Drachen bringt die größte Schadensspitze.",
+      "dps": "Alten Boss schnell auf 35 %, damit keine Überschneidung.",
+      "achtung": "Time-Lost Arrow: 50 m, schnell nachheilen (Datamining)."
+    },
+    {
+      "id": "sylvestris", "name": "Sylvestris Dusksong", "fluegel": "wald",
+      "kurz": "Mit Greif Stormwraith, gemeinsamer Lebenspool. Eher einfach.",
+      "mechaniken": [
+        { "name": "Charged Shot", "tun": "Schwerer Treffer auf den Tank." },
+        { "name": "Ricochet", "tun": "Raid-Schaden, verteilt stehen hilft vermutlich." },
+        { "name": "Greif-Phase", "tun": "Boss nimmt 99 % weniger Schaden. Greif stürmt Spieler an und verteilt Flüche: entfluchen." },
+        { "name": "Gemeinsame Phase", "tun": "Boss reitet auf dem Greif, alles gleichzeitig." }
+      ],
+      "tank": "Tank-Cooldowns für Charged Shot.",
+      "heal": "Flüche entfernen.",
+      "dps": "DoTs auf beide, aller Schaden zählt.",
+      "achtung": ""
+    },
+    {
+      "id": "council", "name": "Council of Thorns", "fluegel": "ende",
+      "kurz": "Schwerer Sprung. Vier Bosse, gemeinsamer Lebenspool, weit auseinander ziehen. Vier Tanks.",
+      "mechaniken": [
+        { "name": "Elder Cindarian (Hurricane)", "tun": "Hurricane auf zufälligen Spieler, 40 m Reichweite. Nur sein Tank, ein paar Heiler, Jäger und ein Magier bleiben bei ihm, alle anderen außer Reichweite." },
+        { "name": "Feral-Druide", "tun": "Weit nach hinten ziehen. Wutanfall per Einlullender Schuss entfernen (Buch droppt vorher im Raid)." },
+        { "name": "Resto-Druide", "tun": "Unten links tanken. Jede Gelassenheit kicken, sehr kurzer Cast." },
+        { "name": "Lady Starsong (Caster)", "tun": "Sichtlinie nutzen, um Casts zu vermeiden." },
+        { "name": "Treants", "tun": "Endlos kiten (verlangsambar, wurzelbar, stunbar). Ausreißer nimmt ein Tank." }
+      ],
+      "tank": "Vier Tanks, je einer pro Boss. Sehr viel Tankschaden.",
+      "heal": "Tankheilung hat Vorrang.",
+      "dps": "Auf Totenkopf. Kontrolle vor Tempo.",
+      "achtung": "Bosse nie stapeln."
+    },
+    {
+      "id": "nythus", "name": "Nythus the Dreambound", "fluegel": "ende",
+      "kurz": "Verteilt stehen wegen Kettenblitz. Brambles töten oder stunnen. In der Traumphase unendlich Mana.",
+      "mechaniken": [
+        { "name": "Frontal", "tun": "Tank seitlich, Tankwechsel nach etwa 2 Stapeln." },
+        { "name": "Emerald Lightning", "tun": "Springt und wird stärker. Verteilt in Paaren oder Dreiergruppen, etwa 15 m Abstand." },
+        { "name": "Brambles", "tun": "Halten einen Spieler fest und töten ihn bei Ablauf. Töten oder stunnen (Stun setzt zurück). Nahkampf nicht zwischen den Gruppen laufen." },
+        { "name": "Unstable Dream", "tun": "Bei voller Energie: hoher Raid-Schaden, Heiler haben unendlich Mana. Teure Heilungen nutzen." },
+        { "name": "Dreamless Waking", "tun": "Danach 10 s Stun, Boss nimmt 100 % mehr Schaden: alles zünden, Brambles nicht vergessen." }
+      ],
+      "tank": "Zwei Tanks, Wechsel alle 2 Stapel.",
+      "heal": "Mehr Heiler machen es leicht, Progress hat mit 6 Heilern getötet.",
+      "dps": "Burst in Dreamless Waking.",
+      "achtung": "Verteilt bleiben."
+    },
+    {
+      "id": "wildking", "name": "The Wild King", "fluegel": "ende",
+      "kurz": "Valdrus Blackthorne. Drei Phasen mit Tierformen, ab 60 % Irrlichter, ab 45 % Wild Form.",
+      "mechaniken": [
+        { "name": "Dread Raven", "tun": "Furcht auf 4 bis 5 Spieler: Totem des Erdstoßes. Blutung: Tankwechsel." },
+        { "name": "Dreamfall", "tun": "Raidweiter DoT, durchheilen." },
+        { "name": "Nashorn (Savage Slam)", "tun": "Stürmt Spieler an, AoE um sich. Nicht im Nahkampf stehen." },
+        { "name": "Cosmic Wrath", "tun": "Naturschaden: Naturresistenz hilft." },
+        { "name": "Spinne", "tun": "Fünf Spieler eingesponnen. Alle stapeln, Netze per AoE freihauen (Dynamit, Pioniersprengladungen in Phase 2 sparen)." },
+        { "name": "Wild Spirits (ab 60 %)", "tun": "Fixieren einen Spieler, explodieren bei Kontakt in 20 m: Wipe. Durch den Boss kiten und töten. In der Raben-Form Abstand, Furcht kann reinschicken." },
+        { "name": "Phase 3 (ab 45 %)", "tun": "Langer Cast Wild Form. Furcht bleibt, grüne Pfützen meiden, Gift-Debuffs entfernen." },
+        { "name": "Kettenblitz auf Tank (P3)", "tun": "Tank weit weg vom Raid. Erdung-Totems rotieren, die fangen den Blitz." }
+      ],
+      "tank": "Tankwechsel auf Blutung. In Phase 3 weit weg vom Raid.",
+      "heal": "Mana einteilen, Phase 3 ist ein Rennen gegen das Mana.",
+      "dps": "Irrlichter haben Vorrang.",
+      "achtung": "Schamanen: Totem des Erdstoßes und Erdung-Totems einteilen."
+    }
+  ]
+}
